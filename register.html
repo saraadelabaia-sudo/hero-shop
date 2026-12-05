@@ -1,0 +1,389 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon"
+          type="image/svg+xml"
+          href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/solid/bolt.svg">
+    <title>HERO | Create Account</title>
+
+    <link href="lib/bootstrap/css/bootstrap.css" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/ca96ccc919.js"
+            crossorigin="anonymous"></script>
+    <link href="css/mediaAndNav.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="css/clamp.css" rel="stylesheet" />
+</head>
+
+<body class="bg-primary-subtle" style="font-family: 'Inter', sans-serif;">
+
+
+    <nav id="mainNavbar"
+         class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3 bg-primary-subtle">
+
+        <div class="container-fluid">
+
+
+            <a class="navbar-brand text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;"
+               href="index.html">
+
+                <i class="fa-solid fa-bolt"></i>
+                HERO
+
+            </a>
+
+            <button class="navbar-toggler border-0"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarSupportedContent">
+
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="offcanvas offcanvas-end bg-primary-subtle"
+                 tabindex="-1"
+                 id="navbarSupportedContent">
+
+                <div class="offcanvas-header border-bottom">
+
+                    <h4 class="offcanvas-title text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">
+
+                        <i class="fa-solid fa-bolt"></i>
+                        HERO
+
+                    </h4>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="offcanvas">
+                    </button>
+
+                </div>
+
+                <div class="offcanvas-body align-items-center">
+
+
+                    <ul class="navbar-nav me-auto gap-lg-2 mb-3 mb-lg-0" style="font-family: 'Poppins', sans-serif;">
+
+                        <li class="nav-item">
+
+                            <a class="nav-link active fw-semibold text-primary"
+                               href="index.html"
+                               aria-current="page">
+                                Home
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="about.html">
+                                About
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="help.html">
+                                Help
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="contactUs.html">
+                                Contact
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-start"
+         tabindex="-1"
+         id="cartOffcanvas">
+
+        <div class="offcanvas-header bg-primary-subtle border-bottom">
+
+            <h5 class="offcanvas-title text-primary fw-bold   me-2 fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;"
+                id="cartTitle">
+
+                <i class="fa-solid fa-cart-shopping me-2"></i>
+                My Cart
+
+            </h5>
+
+            <span id="cartCount"
+                  class="badge rounded-pill text-bg-secondary">
+
+                0 items
+
+            </span>
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Close">
+            </button>
+
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column">
+
+
+            <div id="emptyCart"
+                 class="d-flex flex-column flex-grow-1
+             justify-content-center align-items-center
+             text-center py-5">
+
+                <div class="rounded-circle bg-primary-subtle
+                 p-4 mb-4">
+
+                    <i class="fa-solid fa-cart-shopping
+                   text-primary display-4"></i>
+
+                </div>
+
+                <h5 class="fw-bold fs-fluid-3" style="font-family: 'Space Grotesk', sans-serif;">
+                    Your cart is empty
+                </h5>
+
+                <p class="text-secondary">
+
+                    Looks like you haven't added
+                    any products yet.
+
+                </p>
+
+            </div>
+
+
+
+        </div>
+
+
+        <div class="border-top p-3">
+
+            <div class="bg-primary-subtle rounded-3 p-3 mb-3">
+
+                <div class="d-flex justify-content-between">
+
+                    <span class="text-secondary">
+                        Total items
+                    </span>
+
+                    <span id="totalItems" class="fw-bold">
+                        0
+                    </span>
+
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between
+                 align-items-center">
+
+                    <h5 class="fw-bold mb-0 fs-fluid-3" style="font-family: 'Space Grotesk', sans-serif;">
+                        Total
+                    </h5>
+
+                    <h5 id="cartTotal"
+                        class="text-primary fw-bold mb-0">
+
+                        0.00 LYD
+
+                    </h5>
+
+                </div>
+
+            </div>
+
+            <button type="button"
+                    class="btn btn-primary w-100 mb-2" style="font-family: 'Poppins', sans-serif;"
+                    data-bs-dismiss="offcanvas">
+
+                <i class="fa-solid fa-arrow-left me-2"></i>
+                Continue Shopping
+
+            </button>
+
+            <button type="button"
+                    id="clearCart"
+                    class="btn btn-outline-danger w-100" style="font-family: 'Poppins', sans-serif;">
+
+                <i class="fa-solid fa-trash me-2"></i>
+                Clear Cart
+
+            </button>
+
+        </div>
+
+    </div>
+    <div class="container-md">
+
+        <div class="row justify-content-center align-items-center min-vh-100 py-4">
+
+            <div class="col-12 col-md-10 col-lg-8">
+
+                <form>
+
+                    <div class="card border-primary-subtle shadow-lg rounded-4 overflow-hidden">
+
+                        <div class="card-header text-white text-center py-4"
+                             style="background-color: midnightblue;">
+
+                            <h2 class="fw-bold mb-2 fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">HERO</h2>
+
+                            <h4 class="fs-fluid-3" style="font-family: 'Space Grotesk', sans-serif;">Create Account</h4>
+
+                            <small class="text-white-50">
+                                Your journey into technology starts here.
+                            </small>
+
+                        </div>
+
+                        <div class="card-body bg-white p-4 p-md-5">
+
+
+                            <div class="row g-3 mb-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="firstName" class="form-label fw-medium">
+                                        First Name
+                                    </label>
+
+                                    <input type="text"
+                                           class="form-control"
+                                           id="firstName"
+                                           placeholder="First name"
+                                           required>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <label for="lastName" class="form-label fw-medium">
+                                        Last Name
+                                    </label>
+
+                                    <input type="text"
+                                           class="form-control"
+                                           id="lastName"
+                                           placeholder="Last name"
+                                           required>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col mb-2">
+
+                                <label for="inputEmail" class="form-label fw-medium">
+                                    Email
+                                </label>
+                                <input type="email" class="form-control" id="inputEmail" placeholder="example@email.com" required>
+
+                            </div>
+
+
+                            <div class="row g-3 mb-4">
+
+                                <div class="col-md-6">
+
+                                    <label for="inputPassword" class="form-label fw-medium">
+                                        Password
+                                    </label>
+
+                                    <input type="password"
+                                           class="form-control"
+                                           id="inputPassword"
+                                           placeholder="Enter password"
+                                           required>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <label for="confirmPassword" class="form-label fw-medium">
+                                        Confirm Password
+                                    </label>
+
+                                    <input type="password"
+                                           class="form-control"
+                                           id="confirmPassword"
+                                           placeholder="Confirm password"
+                                           required>
+
+                                </div>
+
+                            </div>
+
+                            <div class=" d-grid mb-2 mt-5">
+
+                                <button type="submit"
+                                        class="btn btn-primary py-2 fw-semibold" style="font-family: 'Poppins', sans-serif;">
+
+                                    Create Account
+
+                                </button>
+
+                            </div>
+
+                            <div class="text-center mt-3">
+
+                                <a href="index.html"
+                                   class="text-primary-emphasis text-decoration-none" style="font-family: 'Poppins', sans-serif;">
+
+                                    <i class="fa-solid fa-arrow-left me-2"></i>
+
+                                    Back to Home
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/jquery/jquery.min.js"></script>
+
+</body>
+</html>

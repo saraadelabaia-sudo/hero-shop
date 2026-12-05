@@ -1,0 +1,769 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hero Shop</title>
+    <link rel="icon"
+          type="image/svg+xml"
+          href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/solid/bolt.svg">
+
+    <link href="lib/bootstrap/css/bootstrap.css" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/ca96ccc919.js" crossorigin="anonymous"></script>
+    <link href="css/scroll.css" rel="stylesheet" />
+    <link href="css/mediaAndNav.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="css/clamp.css" rel="stylesheet" />
+</head>
+<body style="font-family: 'Inter', sans-serif;">
+
+    <nav id="mainNavbar"
+         class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3 bg-primary-subtle">
+
+        <div class="container-fluid">
+
+
+            <a class="navbar-brand text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;"
+               href="index.html">
+
+                <i class="fa-solid fa-bolt"></i>
+                HERO
+
+            </a>
+
+            <button class="navbar-toggler border-0"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarSupportedContent">
+
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="offcanvas offcanvas-end bg-primary-subtle"
+                 tabindex="-1"
+                 id="navbarSupportedContent">
+
+                <div class="offcanvas-header border-bottom">
+
+                    <h4 class="offcanvas-title text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">
+
+                        <i class="fa-solid fa-bolt"></i>
+                        HERO
+
+                    </h4>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="offcanvas">
+                    </button>
+
+                </div>
+
+                <div class="offcanvas-body align-items-center">
+
+
+                    <ul class="navbar-nav me-auto gap-lg-2 mb-3 mb-lg-0" style="font-family: 'Poppins', sans-serif;">
+
+                        <li class="nav-item">
+
+                            <a class="nav-link active fw-semibold text-primary"
+                               href="index.html"
+                               aria-current="page">
+                                Home
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="about.html">
+                                About
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="help.html">
+                                Help
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="contactUs.html">
+                                Contact
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                    <form class="d-flex mb-3 mb-lg-0 me-lg-3">
+
+                        <div class="input-group">
+
+                            <input type="search" id="searchInput"
+                                   class="form-control bg-light"
+                                   placeholder="Search...">
+
+
+                            <button class="btn btn-outline-primary"
+                                    type="button">
+
+                                <i class="fa-solid fa-magnifying-glass"></i>
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <div class="d-flex align-items-center mt-2 gap-3">
+                        <button class="btn text-primary fs-5 position-relative"
+                                type="button"
+                                data-bs-toggle="offcanvas"
+                                data-bs-target="#cartOffcanvas">
+
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                            <span style="font-size:12px;" id="cartBadge"
+                                  class="position-absolute top-0 start-100  translate-middle badge rounded-pill  bg-danger">
+                                0
+
+                            </span>
+
+                        </button>
+                        <div class="dropdown">
+                            <button type="button"
+                                    class="btn btn-primary dropdown-toggle px-4"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false"
+                                    style="font-family: 'Poppins', sans-serif;">
+
+                                <i class="fa-regular fa-user me-1"></i>
+                                Account
+
+                            </button>
+
+                            <ul class="dropdown-menu dropdown-menu-end">
+
+                                <li>
+                                    <a class="dropdown-item" href="login.html">
+                                        <i class="fa-solid fa-right-to-bracket me-2"></i>
+                                        Login
+                                    </a>
+                                </li>
+
+                                <li><hr class="dropdown-divider"></li>
+
+                                <li>
+                                    <a class="dropdown-item" href="register.html">
+                                        <i class="fa-solid fa-user-plus me-2"></i>
+                                        Create Account
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="offcanvas offcanvas-start"
+         tabindex="-1"
+         id="cartOffcanvas">
+
+        <div class="offcanvas-header bg-primary-subtle border-bottom">
+
+            <h5 class="offcanvas-title text-primary fw-bold   me-2 fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;"
+                id="cartTitle">
+
+                <i class="fa-solid fa-cart-shopping me-2"></i>
+                My Cart
+
+            </h5>
+
+            <span id="cartCount"
+                  class="badge rounded-pill text-bg-secondary">
+
+                0 items
+
+            </span>
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="offcanvas">
+            </button>
+
+        </div>
+
+        <div class="offcanvas-body d-flex flex-column">
+
+
+            <div id="emptyCart"
+                 class="d-flex flex-column flex-grow-1
+                    justify-content-center align-items-center
+                    text-center py-5">
+
+                <div class="rounded-circle bg-primary-subtle
+                        p-4 mb-4">
+
+                    <i class="fa-solid fa-cart-shopping
+                          text-primary display-4"></i>
+
+                </div>
+
+                <h5 class="fw-bold fs-fluid-3" style="font-family: 'Space Grotesk', sans-serif;">
+                    Your cart is empty
+                </h5>
+
+                <p class="text-secondary">
+
+                    Looks like you haven't added
+                    any products yet.
+
+                </p>
+
+            </div>
+
+
+
+        </div>
+
+
+        <div class="border-top p-3">
+
+            <div class="bg-primary-subtle rounded-3 p-3 mb-3">
+
+                <div class="d-flex justify-content-between">
+
+                    <span class="text-secondary">
+                        Total items
+                    </span>
+
+                    <span id="totalItems" class="fw-bold">
+                        0
+                    </span>
+
+                </div>
+
+                <hr>
+
+                <div class="d-flex justify-content-between
+                        align-items-center">
+
+                    <h5 class="fw-bold mb-0 fs-fluid-3" style="font-family: 'Space Grotesk', sans-serif;">
+                        Total
+                    </h5>
+
+                    <h5 id="cartTotal"
+                        class="text-primary fw-bold mb-0">
+
+                        0.00 $
+
+                    </h5>
+
+                </div>
+
+            </div>
+
+            <button type="button"
+                    id="checkoutButton"
+                    class="btn btn-outline-success w-100 mb-2"
+                    data-bs-dismiss="offcanvas"
+                    data-bs-toggle="modal"
+                    data-bs-target="#checkoutModal"
+                    disabled>
+                <i class="fa-solid fa-check me-2"></i>
+                Checkout
+            </button>
+
+            <button type="button"
+                    id="clearCart"
+                    class="btn btn-outline-danger w-100" style="font-family: 'Poppins', sans-serif;">
+
+                <i class="fa-solid fa-trash me-2"></i>
+                Clear Cart
+
+            </button>
+
+        </div>
+
+    </div>
+    <div class="modal fade"
+         id="checkoutModal"
+         tabindex="-1"  >
+
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header bg-primary-subtle">
+
+                    <h5 class="modal-title text-primary fw-bold">
+                        Confirm Your Order
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close">
+                    </button>
+
+                </div>
+
+                <div class="modal-body text-center py-4">
+
+                    <i class="fa-solid fa-cart-shopping
+                          text-primary display-5 mb-3"></i>
+
+                    <p>Would you like to confirm your order?</p>
+
+                    <h4 class="text-primary fw-bold"></h4>
+
+                    <small class="text-secondary">
+                        Demo checkout — no payment will be processed.
+                    </small>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-outline-secondary"
+                            data-bs-dismiss="modal">
+                        Cancel
+                    </button>
+
+                    <button type="button"class="btn btn-primary"data-bs-dismiss="modal"  onclick="document.getElementById('clearCart').click()">
+                        Confirm Order
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade mb-2 " data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active" data-bs-interval="2000">
+
+                <img src="/img/brecht-corbeel-q5EUp6a67pg-unsplash.jpg" class="d-block w-100 carousel-img" alt="...">
+
+                <div class="carousel-caption">
+                    <h5 class="fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">Discover What's Next</h5>
+                    <p>Explore the technology shaping tomorrow.</p>
+                </div>
+
+            </div>
+
+            <div class="carousel-item" data-bs-interval="2000">
+
+                <img src="/img/felix-besombes-EzrHLVd83h0-unsplash.jpg" class="d-block w-100 carousel-img" alt="...">
+                <div class="carousel-caption">
+                    <h5 class="fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">Upgrade Your Everyday</h5>
+                    <p>Discover smart devices that make life easier.</p>
+                </div>
+
+            </div>
+
+            <div class="carousel-item" data-bs-interval="2000">
+
+                <img src="/img/kyle-williamson-cgou7qYvk6U-unsplash.jpg" class="d-block w-100 carousel-img" alt="...">
+                <div class="carousel-caption">
+                    <h5 class="fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">Your Next Discovery Starts Here</h5>
+                    <p>Explore new ideas, powerful tools, and endless possibilities.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!--<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>-->
+
+    </div>
+
+
+    <div class="container my-4">
+
+        <div class="card border-primary-subtle
+                bg-primary-subtle rounded-3">
+
+            <div class="card-body text-center p-3 p-md-5">
+
+                <h3 class="text-primary fw-bold mb-3 fs-fluid-1" style="font-family: 'Space Grotesk', sans-serif;">
+                    Welcome to Hero
+                </h3>
+
+                <p class="card-text mb-0">
+
+                    Your gateway to the world of technology.
+                    Discover the latest innovations,
+                    explore smart devices,
+                    and find inspiration for your next big idea.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="container mt-5 mb-5">
+
+        <div class="row g-2 g-md-4 justify-content-center">
+            <div class="col-6 col-md-4 col-lg-3 product-card" data-name="Computer">
+
+                <div class="card h-100 shadow-sm mx-auto "
+                     style="max-width:16rem;">
+
+                    <img src="/img/computer.png"
+                         class="card-img-top object-fit-contain p-2 product-img"
+                         alt="Computer">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title mb-2 fs-fluid-4" style="font-family: 'Poppins', sans-serif;">Computer</h5>
+                        <h6 class="text-secondary"> the price :1000$</h6>
+                        <a href="#liveToast" data-price="1000" class="btn btn-primary add-to-cart" style="font-family: 'Poppins', sans-serif;">
+                            Add to the cart
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class=" col-6 col-md-4 col-lg-3 product-card" data-name="Mouse">
+
+                <div class="card h-100 shadow-sm mx-auto"
+                     style="max-width:16rem;">
+
+                    <img src="/img/OIP (5).jpg"
+                         class="card-img-top object-fit-contain p-2 product-img"
+                         alt="Mouse">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title mb-2 fs-fluid-4" style="font-family: 'Poppins', sans-serif;">Mouse</h5>
+                        <h6 class="text-secondary"> the price :20$</h6>
+                        <a href="#liveToast" data-price="20" class="btn btn-primary add-to-cart" style="font-family: 'Poppins', sans-serif;">
+                            Add to the cart
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 product-card" data-name="Gaming Accessories">
+
+                <div class="card h-100 shadow-sm mx-auto"
+                     style="max-width:16rem;">
+
+                    <img src="/img/istockphoto-1170073827-1024x1024.jpg"
+                         class="card-img-top object-fit-contain p-2 product-img"
+                         alt="Gaming Accessories">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title mb-2 fs-fluid-4" style="font-family: 'Poppins', sans-serif;">Gaming Accessories</h5>
+                        <h6 class="text-secondary"> the price :500$</h6>
+                        <a href="#liveToast" data-price="500" class="btn btn-primary add-to-cart" style="font-family: 'Poppins', sans-serif;">
+                            Add to the cart
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-6 col-md-4 col-lg-3 product-card" data-name="Gaming Hardware">
+
+                <div class="card h-100 shadow-sm mx-auto"
+                     style="max-width:16rem;">
+
+                    <img src="/img/brecht-corbeel-q5EUp6a67pg-unsplash.jpg"
+                         class="card-img-top object-fit-contain p-2 product-img"
+                         alt="Gaming Hardware">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title mb-2 fs-fluid-4" style="font-family: 'Poppins', sans-serif;">Gaming Hardware</h5>
+                        <h6 class="text-secondary"> the price :2000$</h6>
+                        <a href="#liveToast" data-price="2000" class="btn btn-primary add-to-cart" style="font-family: 'Poppins', sans-serif;">
+                            Add to the cart
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3  ">
+
+        <div class="toast" id="liveToast">
+            <div class="toast-header bg-primary-subtle">
+                <strong class=" text-primary" style="font-family: 'Space Grotesk', sans-serif;">Hero</strong>
+                <button type="button" class="btn-close ms-auto" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                we add it to the cart.
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <footer class="bg-primary-subtle mt-5 pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <h3 class="text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">HERO</h3>
+
+                    <p class="text-secondary">
+                        Your gateway to the world of technology.
+                        Discover, explore and upgrade your digital life.
+                    </p>
+                    <div class="d-flex gap-3 fs-4">
+
+                        <a href="#" class="text-primary">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="#" class="text-primary">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="text-primary">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+                <div class="col-6 col-md-3 col-lg-4">
+
+                    <h5 class="text-primary mb-3 fs-fluid-4" style="font-family: 'Space Grotesk', sans-serif;">Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="index.html"
+                               class="text-secondary text-decoration-none">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#"
+                               class="text-secondary text-decoration-none">
+                                Products
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#"
+                               class="text-secondary text-decoration-none">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="login.html"
+                               class="text-secondary text-decoration-none">
+                                Login
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+                <div class="col-6 col-md-3 col-lg-4">
+
+                    <h5 class="text-primary mb-3 fs-fluid-4" style="font-family: 'Space Grotesk', sans-serif;">Support</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="/contactUs.html"
+                               class="text-secondary text-decoration-none">
+                                Contact Us
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="/help.html"
+                               class="text-secondary text-decoration-none">
+                                Help Center
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#"
+                               class="text-secondary text-decoration-none">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#"
+                               class="text-secondary text-decoration-none">
+                                Terms & Conditions
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row mt-4">
+
+                <div class="col-12">
+
+                    <div class="border border-primary-subtle rounded p-4">
+
+                        <h5 class="text-primary fs-fluid-4" style="font-family: 'Space Grotesk', sans-serif;">Stay Connected</h5>
+
+                        <p class="text-secondary">
+                            Subscribe to receive the latest technology updates.
+                        </p>
+
+                        <form>
+
+                            <div class="input-group">
+
+                                <input type="email"
+                                       class="form-control"
+                                       placeholder="Enter your email"
+                                       aria-label="Email"
+                                       required>
+
+                                <button type="submit"
+                                        class="btn btn-primary" style="font-family: 'Poppins', sans-serif;">
+                                    Subscribe
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <hr class="border-primary">
+            <div class="text-center text-secondary">
+
+                <small>
+                    &copy; 2026 HERO. All rights reserved.
+                </small>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <button class="bg-primary" id="upButton" type="button">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+
+    <!---------------------------------------------------------------------------------------------->
+
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!----------------------------------------------------------------------------------------------->
+    <script src="lib/jquery/jquery.min.js"></script>
+    <script src="js/scroll.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            const liveToast = document.getElementById('liveToast');
+
+            const toastBootstrap =
+                bootstrap.Toast.getOrCreateInstance(liveToast);
+
+            $(".add-to-cart").click(function () {
+
+                toastBootstrap.show();
+
+            });
+
+        });
+    </script>
+    <!------------------------------------------------------------------------------------->
+    <script>
+        const searchInput = document.querySelector("#searchInput");
+        const products = document.querySelectorAll(".product-card");
+
+        searchInput.addEventListener("input", function () {
+            const searchText = searchInput.value.trim().toLowerCase();
+
+            products.forEach(function (product) {
+                const productName = product.dataset.name.toLowerCase();
+
+                const matches = productName.includes(searchText);
+
+                product.classList.toggle("d-none", !matches);
+            });
+        });
+    </script>
+    <script src="js/cart.js"></script>
+    <!----------------------------------------------------------------------------------------------------->
+</body>
+</html>

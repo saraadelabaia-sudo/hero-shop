@@ -1,0 +1,258 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon"
+          type="image/svg+xml"
+          href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/svgs/solid/bolt.svg">
+    <title>HERO | Login</title>
+
+    <link href="lib/bootstrap/css/bootstrap.css" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/ca96ccc919.js"
+            crossorigin="anonymous"></script>
+    <link href="css/mediaAndNav.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link href="css/clamp.css" rel="stylesheet" />
+</head>
+
+<body class="bg-primary-subtle" style="font-family: 'Inter', sans-serif;">
+
+
+    <nav id="mainNavbar"
+         class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3 bg-primary-subtle">
+
+        <div class="container-fluid">
+
+
+            <a class="navbar-brand text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;"
+               href="index.html">
+
+                <i class="fa-solid fa-bolt"></i>
+                HERO
+
+            </a>
+
+            <button class="navbar-toggler border-0"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarSupportedContent">
+
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="offcanvas offcanvas-end bg-primary-subtle"
+                 tabindex="-1"
+                 id="navbarSupportedContent">
+
+                <div class="offcanvas-header border-bottom">
+
+                    <h4 class="offcanvas-title text-primary fw-bold fs-fluid-2" style="font-family: 'Space Grotesk', sans-serif;">
+
+                        <i class="fa-solid fa-bolt"></i>
+                        HERO
+
+                    </h4>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="offcanvas">
+                    </button>
+
+                </div>
+
+                <div class="offcanvas-body align-items-center">
+
+
+                    <ul class="navbar-nav me-auto gap-lg-2 mb-3 mb-lg-0" style="font-family: 'Poppins', sans-serif;">
+
+                        <li class="nav-item">
+
+                            <a class="nav-link active fw-semibold text-primary"
+                               href="index.html"
+                               aria-current="page">
+                                Home
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="about.html">
+                                About
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="help.html">
+                                Help
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link fw-semibold"
+                               href="contactUs.html">
+                                Contact
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container-md">
+
+        <div class="row justify-content-center py-5">
+
+            <div class="col-12 col-sm-10 col-md-8 col-lg-5">
+
+                <div class="card border-primary-subtle shadow-lg rounded-4 ">
+
+                    <div class="card-header border-0 text-white text-center py-4"
+                         style="background-color: midnightblue;">
+
+                        <i class="fa-solid fa-bolt fs-2 mb-2"></i>
+
+                        <h2 class="fw-bold mb-2 fs-fluid-2"
+                            style="font-family: 'Space Grotesk', sans-serif;">
+                            Welcome Back
+                        </h2>
+
+                        <p class="text-white-50 mb-0">
+                            Log in to your HERO account.
+                        </p>
+
+                    </div>
+
+                    <div class="card-body bg-white p-4 p-md-5">
+
+                        <form>
+
+                            <div class="mb-4">
+
+                                <label for="inputEmail"
+                                       class="form-label fw-medium">
+                                    Email
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text bg-primary-subtle text-primary">
+                                        <i class="fa-regular fa-envelope"></i>
+                                    </span>
+
+                                    <input type="email"
+                                           class="form-control py-2"
+                                           id="inputEmail"
+                                           name="email"
+                                           placeholder="example@email.com"
+                                           autocomplete="username"
+                                           required>
+
+                                </div>
+
+                            </div>
+
+                            <div class="mb-4">
+
+                                <label for="inputPassword"
+                                       class="form-label fw-medium">
+                                    Password
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text bg-primary-subtle text-primary">
+                                        <i class="fa-solid fa-lock"></i>
+                                    </span>
+
+                                    <input type="password"
+                                           class="form-control py-2"
+                                           id="inputPassword"
+                                           name="password"
+                                           placeholder="Enter your password"
+                                           autocomplete="current-password"
+                                           required>
+
+                                </div>
+
+                            </div>
+
+                            <div class="d-grid">
+
+                                <button type="submit"
+                                        class="btn btn-primary py-2 fw-semibold"
+                                        style="font-family: 'Poppins', sans-serif;">
+
+                                    <i class="fa-solid fa-right-to-bracket me-2"></i>
+                                    Login
+
+                                </button>
+
+                            </div>
+
+                            <p class="text-center text-secondary mt-4 mb-0">
+
+                                Don't have an account?
+
+                                <a href="register.html"
+                                   class="text-primary fw-semibold text-decoration-none">
+                                    Create Account
+                                </a>
+
+                            </p>
+
+                        </form>
+
+                        <hr class="my-4">
+
+                        <div class="text-center">
+
+                            <a href="index.html"
+                               class="text-primary-emphasis text-decoration-none"
+                               style="font-family: 'Poppins', sans-serif;">
+
+                                <i class="fa-solid fa-arrow-left me-2"></i>
+                                Back to Home
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/jquery/jquery.min.js"></script>
+
+</body>
+</html>
