@@ -57,6 +57,9 @@ Cart values reset when the page reloads.
 - Using Bootstrap components.
 - Adding interactions and animations with jQuery.
 
+## Live Demo
+
+[Visit HERO Shop](https://saraadelabaia-sudo.github.io/hero-shop/)
 ## Author
 
 Sara Abaia
