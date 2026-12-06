@@ -312,7 +312,7 @@
     </div>
     <div class="modal fade"
          id="checkoutModal"
-         tabindex="-1"  >
+         tabindex="-1">
 
 
         <div class="modal-dialog modal-dialog-centered">
@@ -355,7 +355,7 @@
                         Cancel
                     </button>
 
-                    <button type="button"class="btn btn-primary"data-bs-dismiss="modal"  onclick="document.getElementById('clearCart').click()">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal" onclick="document.getElementById('clearCart').click()">
                         Confirm Order
                     </button>
 
@@ -457,6 +457,9 @@
 
                     <img src="img/computer.png"
                          class="card-img-top object-fit-contain p-2 product-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#computerModal"
+                         style="cursor: pointer;"
                          alt="Computer">
 
                     <div class="card-body text-center">
@@ -479,6 +482,9 @@
 
                     <img src="img/OIP (5).jpg"
                          class="card-img-top object-fit-contain p-2 product-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#mouseModal"
+                         style="cursor: pointer;"
                          alt="Mouse">
 
                     <div class="card-body text-center">
@@ -501,6 +507,9 @@
 
                     <img src="img/istockphoto-1170073827-1024x1024.jpg"
                          class="card-img-top object-fit-contain p-2 product-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#gamingAccessoriesModal"
+                         style="cursor: pointer;"
                          alt="Gaming Accessories">
 
                     <div class="card-body text-center">
@@ -523,6 +532,9 @@
 
                     <img src="img/brecht-corbeel-q5EUp6a67pg-unsplash.jpg"
                          class="card-img-top object-fit-contain p-2 product-img"
+                         data-bs-toggle="modal"
+                         data-bs-target="#gamingHardwareModal"
+                         style="cursor: pointer;"
                          alt="Gaming Hardware">
 
                     <div class="card-body text-center">
@@ -540,9 +552,457 @@
             </div>
         </div>
     </div>
+    <div class="modal fade" id="computerModal" tabindex="-1">
 
+        <div class="modal-dialog modal-dialog-centered modal-lg">
 
+            <div class="modal-content">
 
+                <div class="modal-header bg-primary-subtle">
+
+                    <h5 class="modal-title text-primary fw-bold fs-fluid-2"
+                        style="font-family: 'Space Grotesk', sans-serif;">
+                        Computer Details
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-6">
+
+                            <img src="/img/computer.png"
+                                 class="img-fluid w-100 object-fit-contain"
+                                 alt="Computer">
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <h4 class="fw-bold fs-fluid-3"
+                                style="font-family: 'Poppins', sans-serif;">
+                                Computer
+                            </h4>
+
+                            <h5 class="text-primary fw-bold">
+                                $1000
+                            </h5>
+
+                            <p class="text-secondary">
+                                A powerful computer designed for gaming,
+                                programming and everyday use.
+                            </p>
+
+                            <hr>
+
+                            <h6 class="fw-bold">
+                                Specifications
+                            </h6>
+
+                            <ul class="list-group list-group-flush">
+
+                                <li class="list-group-item">
+                                    Processor: Intel Core i7
+                                </li>
+
+                                <li class="list-group-item">
+                                    RAM: 16 GB
+                                </li>
+
+                                <li class="list-group-item">
+                                    Storage: 512 GB SSD
+                                </li>
+
+                                <li class="list-group-item">
+                                    Condition: New
+                                </li>
+
+                            </ul>
+
+                            <span class="badge bg-success mt-3">
+                                In Stock
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-primary add-to-cart"
+                            data-price="1000"
+                            data-bs-dismiss="modal">
+
+                        <i class="fa-solid fa-cart-shopping me-2"></i>
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="mouseModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header bg-primary-subtle">
+
+                    <h5 class="modal-title text-primary fw-bold fs-fluid-2"
+                        style="font-family: 'Space Grotesk', sans-serif;">
+                        Mouse Details
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-6">
+
+                            <img src="/img/OIP (5).jpg"
+                                 class="img-fluid w-100 object-fit-contain"
+                                 alt="Mouse">
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <h4 class="fw-bold fs-fluid-3"
+                                style="font-family: 'Poppins', sans-serif;">
+                                Mouse
+                            </h4>
+
+                            <h5 class="text-primary fw-bold">
+                                $20
+                            </h5>
+
+                            <p class="text-secondary">
+                                A comfortable and responsive mouse designed
+                                for smooth navigation, gaming and everyday use.
+                            </p>
+
+                            <hr>
+
+                            <h6 class="fw-bold">
+                                Specifications
+                            </h6>
+
+                            <ul class="list-group list-group-flush">
+
+                                <li class="list-group-item">
+                                    Sensor: Optical
+                                </li>
+
+                                <li class="list-group-item">
+                                    Connectivity: USB
+                                </li>
+
+                                <li class="list-group-item">
+                                    Design: Ergonomic
+                                </li>
+
+                                <li class="list-group-item">
+                                    Condition: New
+                                </li>
+
+                            </ul>
+
+                            <span class="badge bg-success mt-3">
+                                In Stock
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-primary add-to-cart"
+                            data-price="20"
+                            data-bs-dismiss="modal">
+
+                        <i class="fa-solid fa-cart-shopping me-2"></i>
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="modal fade" id="gamingAccessoriesModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header bg-primary-subtle">
+
+                    <h5 class="modal-title text-primary fw-bold fs-fluid-2"
+                        style="font-family: 'Space Grotesk', sans-serif;">
+                        Gaming Accessories Details
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-6">
+
+                            <img src="/img/istockphoto-1170073827-1024x1024.jpg"
+                                 class="img-fluid w-100 object-fit-contain"
+                                 alt="Gaming Accessories">
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <h4 class="fw-bold fs-fluid-3"
+                                style="font-family: 'Poppins', sans-serif;">
+                                Gaming Accessories
+                            </h4>
+
+                            <h5 class="text-primary fw-bold">
+                                $500
+                            </h5>
+
+                            <p class="text-secondary">
+                                Upgrade your gaming experience with
+                                high-quality accessories designed for
+                                comfort, precision and performance.
+                            </p>
+
+                            <hr>
+
+                            <h6 class="fw-bold">
+                                Specifications
+                            </h6>
+
+                            <ul class="list-group list-group-flush">
+
+                                <li class="list-group-item">
+                                    Gaming Keyboard
+                                </li>
+
+                                <li class="list-group-item">
+                                    Gaming Mouse
+                                </li>
+
+                                <li class="list-group-item">
+                                    Gaming Headset
+                                </li>
+
+                                <li class="list-group-item">
+                                    RGB Lighting
+                                </li>
+
+                                <li class="list-group-item">
+                                    Condition: New
+                                </li>
+
+                            </ul>
+
+                            <span class="badge bg-success mt-3">
+                                In Stock
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-primary add-to-cart"
+                            data-price="500"
+                            data-bs-dismiss="modal">
+
+                        <i class="fa-solid fa-cart-shopping me-2"></i>
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="modal fade" id="gamingHardwareModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header bg-primary-subtle">
+
+                    <h5 class="modal-title text-primary fw-bold fs-fluid-2"
+                        style="font-family: 'Space Grotesk', sans-serif;">
+                        Gaming Hardware Details
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-6">
+
+                            <img src="/img/brecht-corbeel-q5EUp6a67pg-unsplash.jpg"
+                                 class="img-fluid w-100 object-fit-contain"
+                                 alt="Gaming Hardware">
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <h4 class="fw-bold fs-fluid-3"
+                                style="font-family: 'Poppins', sans-serif;">
+                                Gaming Hardware
+                            </h4>
+
+                            <h5 class="text-primary fw-bold">
+                                $2000
+                            </h5>
+
+                            <p class="text-secondary">
+                                Powerful gaming hardware designed to deliver
+                                exceptional performance, smooth gameplay
+                                and an immersive gaming experience.
+                            </p>
+
+                            <hr>
+
+                            <h6 class="fw-bold">
+                                Specifications
+                            </h6>
+
+                            <ul class="list-group list-group-flush">
+
+                                <li class="list-group-item">
+                                    Processor: Intel Core i9
+                                </li>
+
+                                <li class="list-group-item">
+                                    Graphics: NVIDIA GeForce RTX 4070
+                                </li>
+
+                                <li class="list-group-item">
+                                    RAM: 32 GB
+                                </li>
+
+                                <li class="list-group-item">
+                                    Storage: 1 TB SSD
+                                </li>
+
+                                <li class="list-group-item">
+                                    Cooling: Advanced Cooling System
+                                </li>
+
+                                <li class="list-group-item">
+                                    Condition: New
+                                </li>
+
+                            </ul>
+
+                            <span class="badge bg-success mt-3">
+                                In Stock
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-primary add-to-cart"
+                            data-price="2000"
+                            data-bs-dismiss="modal">
+
+                        <i class="fa-solid fa-cart-shopping me-2"></i>
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
     <div class="toast-container position-fixed bottom-0 end-0 p-3  ">
 
